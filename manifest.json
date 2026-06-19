@@ -1,0 +1,30 @@
+{
+  "name": "Home_Automation",
+  "version": "1.0.0",
+  "home_assistant_domain": "esphome",
+  "funding_url": "https://github.com/noyeladatte",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "./firmware/antigravity_updated_code_for_home_automation_19.06.26.ino.bootloader.bin",
+          "offset": "0x1000"
+        },
+        {
+          "path": "./firmware/antigravity_updated_code_for_home_automation_19.06.26.ino.partitions.bin",
+          "offset": "0x8000"
+        },
+        {
+          "path": "./firmware/boot_app0.bin",
+          "offset": "0xe000"
+        },
+        {
+          "path": "./firmware/antigravity_updated_code_for_home_automation_19.06.26.ino.bin",
+          "offset": "0x10000"
+        }
+      ]
+    }
+  ]
+}
